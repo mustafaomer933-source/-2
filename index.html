@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ترياق</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #0d1b2a, #1b263b);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+  max-width: 600px;
+}
+
+h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.8;
+  margin: 15px 0;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #e0e1dd;
+  color: #0d1b2a;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>ترياق</h1>
+
+<p id="dua">
+اللهم اغفر لها وارحمها واجعل قبرها روضة من رياض الجنة
+</p>
+
+<p>
+اللهم اجعل كل من يدخل هنا يدعو لها
+</p>
+
+<button onclick="changeDua()">ادعُ لها الآن</button>
+
+</div>
+
+<script>
+const duas = [
+"اللهم اغفر لها وارحمها واعفُ عنها",
+"اللهم اجعل قبرها نورا وراحة",
+"اللهم ارفع درجتها في الجنة",
+"اللهم اجمعنا بها في الفردوس الأعلى",
+"اللهم اجعل عملها الصالح شفيعا لها"
+];
+
+function changeDua() {
+  const random = Math.floor(Math.random() * duas.length);
+  document.getElementById("dua").innerText = duas[random];
+}
+</script>
+
+</body>
+</html>
